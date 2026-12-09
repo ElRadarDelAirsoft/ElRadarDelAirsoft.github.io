@@ -9,5 +9,6 @@
 // el banner pero no aparece en /eventos/.
 export const eventInfo = {
   'aHR0cHM6Ly9hcHAuYXJlbmFhaXJzb2Z0cGVydS5jb20': { nombre: 'Partida Arena Airsoft', organizador: 'Arena Airsoft', lugar: 'Arena Airsoft', ciudad: 'Callao', hora: '09:00' },
+  '+51 943 446 795': { nombre: 'CQB Punta Hermosa', organizador: 'CQB Lab', lugar: 'CQB Punta Hermosa', ciudad: 'Lima', hora: '' },
   '+51 994 016 209': { nombre: 'La Cuenca Maldita Airsoft Battle', organizador: 'BB Manda y Rambo Perú', lugar: 'Chaclacayo', ciudad: 'Lima', hora: '09:00' },
 }
